@@ -1,0 +1,16 @@
+# Raw datasets - never upload to GitHub
+data/raw/
+
+# Processed datasets
+data/processed/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
